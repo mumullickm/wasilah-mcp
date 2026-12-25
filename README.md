@@ -56,3 +56,9 @@ This server is authless and stateless. It exposes only public reference data; it
 - **Hijri source.** Uses the Umm al-Qura calendar where the runtime's ICU supports it, and a tabular calculation otherwise. A tabular date can differ from a moon-sighting announcement by a day.
 - **Fully offline.** The connector makes no external API calls. City lookups use a bundled offline database (a subset of GeoNames, CC BY 4.0: top cities per country plus every capital); prayer times, Qibla, and Hijri date are computed on the server. Pass coordinates directly for places not in the database.
 - **Personal data is out of scope.** This server does not touch the on-device Salah tracker. Exposing per-user history would require a Wasilah backend with accounts and OAuth.
+
+## Feedback and contributing
+
+- Questions, bug reports and ideas: open an issue at https://github.com/mumullickm/wasilah-mcp/issues
+- Changes: see [CONTRIBUTING.md](CONTRIBUTING.md) for how to send a pull request and what it needs to be accepted.
+- Security problems: report them privately as described in [SECURITY.md](SECURITY.md), not in a public issue.

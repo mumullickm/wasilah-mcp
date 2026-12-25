@@ -11,7 +11,7 @@
     "test:parity": "node test-parity.mjs"
   },
   "devDependencies": {
-    "wrangler": "^4.151.3"
+    "wrangler": "^4.177.0"
   },
   "license": "MIT",
   "author": "Miraz Mullick"
