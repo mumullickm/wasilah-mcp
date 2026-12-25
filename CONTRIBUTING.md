@@ -23,6 +23,8 @@ Do not report security problems in a public issue. See [SECURITY.md](SECURITY.md
 
 4. Open a pull request against `main` and describe what changed and why.
 
+The same tests run automatically on every push and pull request.
+
 ## What a change needs to be accepted
 
 - The tests pass. A new tool or a change in a calculation comes with a test in `test.mjs` or `test-parity.mjs`.
